@@ -28,7 +28,7 @@ git clone https://github.com/Monika-feg/Feelgood-tatto-API
 ### 2. Klona även frontend-repot
 
 ```bash
-git clone https://github.com/Monika-feg/Feelgood-tatto-API
+git clone https://github.com/Monika-feg/Feelgood-tatto-React
 ```
 
 ### 3. Skapa en databas i MongoDB Atlas
